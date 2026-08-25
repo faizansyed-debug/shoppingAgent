@@ -1,0 +1,194 @@
+[
+  {
+    "id": "p001",
+    "name": "Aria Wireless Headphones",
+    "price": 179.0,
+    "category": "electronics",
+    "image": "https://picsum.photos/seed/p001/400/400",
+    "description": "Over-ear wireless headphones with active noise cancellation and 30-hour battery life."
+  },
+  {
+    "id": "p002",
+    "name": "Pulse Fitness Tracker",
+    "price": 89.0,
+    "category": "electronics",
+    "image": "https://picsum.photos/seed/p002/400/400",
+    "description": "Slim fitness band with heart-rate monitoring, sleep tracking, and a 7-day battery."
+  },
+  {
+    "id": "p003",
+    "name": "Nimbus Bluetooth Speaker",
+    "price": 59.0,
+    "category": "electronics",
+    "image": "https://picsum.photos/seed/p003/400/400",
+    "description": "Compact splash-proof speaker with rich bass and 12-hour playtime."
+  },
+  {
+    "id": "p004",
+    "name": "Vector Mechanical Keyboard",
+    "price": 129.0,
+    "category": "electronics",
+    "image": "https://picsum.photos/seed/p004/400/400",
+    "description": "Hot-swappable mechanical keyboard with per-key RGB and tactile brown switches."
+  },
+  {
+    "id": "p005",
+    "name": "Halo Desk Lamp",
+    "price": 45.0,
+    "category": "home",
+    "image": "https://picsum.photos/seed/p005/400/400",
+    "description": "Adjustable LED desk lamp with warm/cool modes and USB charging port."
+  },
+  {
+    "id": "p006",
+    "name": "Drift Ceramic Mug Set",
+    "price": 32.0,
+    "category": "home",
+    "image": "https://picsum.photos/seed/p006/400/400",
+    "description": "Set of two hand-glazed ceramic mugs, dishwasher and microwave safe."
+  },
+  {
+    "id": "p007",
+    "name": "Linen Throw Blanket",
+    "price": 68.0,
+    "category": "home",
+    "image": "https://picsum.photos/seed/p007/400/400",
+    "description": "Soft washed-linen throw blanket, perfect for the couch or reading nook."
+  },
+  {
+    "id": "p008",
+    "name": "Terra Ceramic Planter",
+    "price": 24.0,
+    "category": "home",
+    "image": "https://picsum.photos/seed/p008/400/400",
+    "description": "Minimalist ceramic planter with drainage tray, fits most small houseplants."
+  },
+  {
+    "id": "p009",
+    "name": "Aspen Wool Sweater",
+    "price": 98.0,
+    "category": "apparel",
+    "image": "https://picsum.photos/seed/p009/400/400",
+    "description": "Crew-neck merino wool sweater, breathable and machine washable."
+  },
+  {
+    "id": "p010",
+    "name": "Ridge Cargo Pants",
+    "price": 74.0,
+    "category": "apparel",
+    "image": "https://picsum.photos/seed/p010/400/400",
+    "description": "Water-resistant cargo pants with articulated knees and six pockets."
+  },
+  {
+    "id": "p011",
+    "name": "Cove Rain Jacket",
+    "price": 132.0,
+    "category": "apparel",
+    "image": "https://picsum.photos/seed/p011/400/400",
+    "description": "Packable waterproof shell jacket with sealed seams and adjustable hood."
+  },
+  {
+    "id": "p012",
+    "name": "Basin Cotton Tee",
+    "price": 28.0,
+    "category": "apparel",
+    "image": "https://picsum.photos/seed/p012/400/400",
+    "description": "Heavyweight organic cotton t-shirt with a relaxed fit."
+  },
+  {
+    "id": "p013",
+    "name": "Solstice Running Shoes",
+    "price": 112.0,
+    "category": "apparel",
+    "image": "https://picsum.photos/seed/p013/400/400",
+    "description": "Lightweight running shoes with responsive foam cushioning."
+  },
+  {
+    "id": "p014",
+    "name": "Atlas Leather Wallet",
+    "price": 54.0,
+    "category": "accessories",
+    "image": "https://picsum.photos/seed/p014/400/400",
+    "description": "Slim bifold wallet in full-grain leather with RFID-blocking lining."
+  },
+  {
+    "id": "p015",
+    "name": "Compass Canvas Backpack",
+    "price": 87.0,
+    "category": "accessories",
+    "image": "https://picsum.photos/seed/p015/400/400",
+    "description": "18L canvas backpack with padded laptop sleeve and leather trim."
+  },
+  {
+    "id": "p016",
+    "name": "Orbit Steel Watch",
+    "price": 165.0,
+    "category": "accessories",
+    "image": "https://picsum.photos/seed/p016/400/400",
+    "description": "Minimalist stainless steel watch with sapphire crystal and 5ATM water resistance."
+  },
+  {
+    "id": "p017",
+    "name": "Filament Sunglasses",
+    "price": 49.0,
+    "category": "accessories",
+    "image": "https://picsum.photos/seed/p017/400/400",
+    "description": "Polarized acetate sunglasses with UV400 protection."
+  },
+  {
+    "id": "p018",
+    "name": "Kindred Yoga Mat",
+    "price": 42.0,
+    "category": "fitness",
+    "image": "https://picsum.photos/seed/p018/400/400",
+    "description": "Non-slip 6mm yoga mat made from natural tree rubber."
+  },
+  {
+    "id": "p019",
+    "name": "Forge Adjustable Dumbbells",
+    "price": 149.0,
+    "category": "fitness",
+    "image": "https://picsum.photos/seed/p019/400/400",
+    "description": "Space-saving dumbbell pair adjustable from 5 to 25 lbs each."
+  },
+  {
+    "id": "p020",
+    "name": "Current Resistance Bands",
+    "price": 22.0,
+    "category": "fitness",
+    "image": "https://picsum.photos/seed/p020/400/400",
+    "description": "Set of five resistance bands with varying tension levels and carry bag."
+  },
+  {
+    "id": "p021",
+    "name": "Basecamp Insulated Bottle",
+    "price": 36.0,
+    "category": "fitness",
+    "image": "https://picsum.photos/seed/p021/400/400",
+    "description": "24oz double-wall insulated bottle, keeps drinks cold for 24 hours."
+  },
+  {
+    "id": "p022",
+    "name": "Meridian Sound Bar",
+    "price": 199.0,
+    "category": "electronics",
+    "image": "https://picsum.photos/seed/p022/400/400",
+    "description": "Compact soundbar with virtual surround sound and HDMI ARC."
+  },
+  {
+    "id": "p023",
+    "name": "Grove Wooden Desk Organizer",
+    "price": 38.0,
+    "category": "home",
+    "image": "https://picsum.photos/seed/p023/400/400",
+    "description": "Solid oak desk organizer with compartments for pens, cards, and cables."
+  },
+  {
+    "id": "p024",
+    "name": "Alpine Beanie",
+    "price": 19.0,
+    "category": "apparel",
+    "image": "https://picsum.photos/seed/p024/400/400",
+    "description": "Ribbed knit beanie in soft acrylic blend, one size fits most."
+  }
+]
